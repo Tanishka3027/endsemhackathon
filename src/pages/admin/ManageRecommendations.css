@@ -1,0 +1,29 @@
+.recommendations-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.recommendations-container h3 {
+  font-weight: 600;
+}
+
+.rec-item {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.rec-item:hover {
+  background-color: #f8f9fa;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  transition: transform 0.1s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+}

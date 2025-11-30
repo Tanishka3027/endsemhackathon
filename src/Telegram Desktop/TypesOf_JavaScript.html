@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of JavaScript</title>
+
+    <!-- Internal JavaScript -->
+    <script>
+        function showInternalMessage() {
+            alert("This is Internal JavaScript!");
+        }
+    </script>
+
+    <!-- Simulating External JavaScript using script tag with src -->
+    <script src="external.js"></script>
+</head>
+<body>
+    <h1>Types of JavaScript</h1>
+
+    <!-- 1. Inline JavaScript -->
+    <h2>1. Inline JavaScript</h2>
+    <!-- Inline JS is written directly in the HTML element -->
+    <button onclick="alert('This is Inline JavaScript!')">Click for Inline JS</button>
+
+    <hr>
+
+    <!-- 2. Internal JavaScript -->
+    <h2>2. Internal JavaScript</h2>
+    <!-- Internal JS is written inside a script tag in the HTML file -->
+    <button onclick="showInternalMessage()">Click for Internal JS</button>
+
+    <hr>
+
+    <!-- 3. External JavaScript -->
+    <h2>3. External JavaScript</h2>
+    <!-- External JS is linked via a separate JS file -->
+    <button onclick="showExternalMessage()">Click for External JS</button>
+
+    <p style="margin-top: 50px;">Note: Ensure you create a separate file <code>external.js</code> in the same folder with the required function.</p>
+
+    <button onclick="changelink()">DOM Example</button>
+    <section>
+      <img
+        src="dinosaur.png" 
+        alt="A red Tyrannosaurus Rex: A two legged dinosaur
+        standing upright like a human, with small arms, and a
+        large head with lots of sharp teeth." />
+      <p>
+        Here we will add a link to the
+        <a href="https://www.mozilla.org/">Mozilla homepage</a>
+      </p>
+    </section>
+
+    <script>
+        function changelink()
+        {
+            const link = document.querySelector("a");
+            link.textContent = "Mozilla Developer Network";
+            link.href = "https://developer.mozilla.org";
+        }
+    </script>
+</body>
+</html>

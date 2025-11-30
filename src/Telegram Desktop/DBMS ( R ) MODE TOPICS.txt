@@ -1,0 +1,87 @@
+DBMS ( R ) MODE TOPICS
+
+CO - 1
+
+1. Database Fundamentals: DBMS Characteristics & Advantages  
+
+2. Database Environment, Database Users  
+
+3. Database Architecture, Data Independence, Languages, Tools, and Interface in DBMS, DBMS Types  
+
+4. Data Modelling: ER Model, Notation Used in ER Diagram  
+
+5. Constraint Types, Relationships in ER Model  
+
+6. Considerations in Designing ER Diagram. Enhanced ER Data Model, EER Diagram  
+
+7. ER to Relational Model  
+
+8. Normalization Process and Normal Forms  
+
+9. First, Second, Third Normal Forms, BCNF  
+
+---
+
+CO - 2
+
+10. Introduction to SQL  
+
+11. Data Definition and Other Languages in SQL, Creating Tables Using PostgreSQL  
+
+12. Data Types, Constraints, DML Statements  
+
+13. SQL Statements Using Nested Subqueries  
+
+14. Joining Relations, Views, Compound Statements, User-Defined Functions  
+
+15. Complex Queries with Syntax  
+
+16. Cursors, Triggers  
+
+17. Data Security Using Access Control  
+
+18. PL/SQL Programs with Syntax and Examples  
+
+---
+
+CO - 3
+
+19. Introduction to Transaction Management & Transaction Processing Issues  
+
+20. Transaction States  
+
+21. ACID Properties  
+
+22. Problems During Multiple Transaction Processing  
+
+23. Concurrency Control Techniques (Locking Protocols) (Part-1)  
+
+24. Timestamp-Based Protocols, Deadlock Prevention Techniques  
+
+25. Recovery Techniques (Rollback, Redo) to Ensure Data Consistency  
+
+26. Indexing Techniques  
+
+27. B-Tree and Hash Indexing  
+
+28. Query Optimization Strategies for Improving Query Performance  
+
+---
+
+CO - 4
+
+29. Introduction to NoSQL Databases  
+
+30. NoSQL Databases Characteristics  
+
+31. Big Data Concepts  
+
+32. Distributed Storage (DFS)  
+
+33. Hadoop Frameworks (HDFS)  
+
+34. Security Considerations in DBMS  
+
+35. Access Control in DBMS - Role-Based Access Control  
+
+36. Database Security Techniques (Encryption, Decryption)  

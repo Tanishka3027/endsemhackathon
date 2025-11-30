@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Login Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+        .form-container {
+            width: 300px;
+            padding: 30px;
+            border: 1px solid #999;
+            border-radius: 8px;
+            align-items:center;
+        }
+        input {
+            width: 100%;
+            margin: 8px 0;
+            padding: 10px;
+        }
+        button {
+            padding: 10px;
+            width: 100%;
+        }
+        .button:hover
+        {
+            background-color: rgb(216, 241, 145);
+            transition: width 5s ease-in-out, height 1s ease-in-out;
+        }
+        
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        #username{
+            margin-right: 10px;
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>Login Form</h2>
+
+    <div class="form-container">
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter username">
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button class="button" onclick="login()">Login</button>
+
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function login() {
+            // Get values from input fields
+            var user = document.getElementById("username").value;
+            var pass = document.getElementById("password").value;
+
+            // Predefined correct credentials
+            var correctUser = "admin";
+            var correctPass = "1234";
+
+            // Check credentials
+            if (user === correctUser && pass === correctPass) {
+                document.getElementById("message").innerText = "Login Successful";
+                document.getElementById("message").style.color = "green";
+            } else {
+                document.getElementById("message").innerText = "Invalid Credentials";
+                document.getElementById("message").style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>

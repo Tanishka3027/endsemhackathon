@@ -1,0 +1,89 @@
+NPS ( R ) MODE TOPICS
+
+CO - 1
+
+1. Introduction to Computer Networks, Uses of Computer Networks  
+
+2. Network Hardware, Network Software  
+
+3. OSI Model – Flipped Learning  
+
+4. TCP/IP Model  
+
+5. Physical Layer: Theoretical Basis for Data Communication, Guided and Unguided Transmission Media  
+
+6. Switching  
+
+7. Data Link Layer: DLL Design Issues  
+
+8. Error Detection Techniques  
+
+9. Error Correction Techniques  
+
+10. Elementary Data Link Protocols, Sliding Window Protocols  
+
+---
+
+CO - 2
+
+11. Medium Access Control Sub Layer: Channel Allocation Problem, Multiple Access Protocols  
+
+12. Design Issues of Network Layer, Inter-networking Devices: Distinguishing Networking Devices and Inter-networking Devices  
+
+13. Virtual Local Area Network (VLANs) – Flipped Learning  
+
+14. Addressing: IP Addressing (IPv4 & IPv6)  
+
+15. IP Tunneling  
+
+16. Subnetting  
+
+17. Network Address Translation (NAT), Port Address Translation (PAT)  
+
+---
+
+CO - 3
+
+18. Address Resolution Protocol (ARP), Dynamic Host Configuration Protocol (DHCP)  
+
+19. Types of Routing: Static  
+
+20. Dynamic Routing  
+
+21. Networking Protocols: Routing Information Protocol (RIP), Open Shortest Path First (OSPF), Border Gateway Protocol (BGP)  
+
+22. Access Control List for IPv4, IPv6, Other Protocols  
+
+23. Transport Layer: Process to Process Delivery, UDP  
+
+24. TCP, Stream Control Transmission Protocol (SCTP)  
+
+25. Congestion Control: Open Loop, Closed Loop, Choke Packets  
+
+26. Quality of Service: Techniques to Improve QoS  
+
+27. Leaky Bucket Algorithm  
+
+28. Token Bucket Algorithm  
+
+29. Application Layer: Domain Name System (DNS), Simple Mail Transfer Protocol (SMTP), Simple Network Management Protocol (SNMP)  
+
+---
+
+CO - 4
+
+30. Introduction to Security, Security Goals  
+
+31. Security Attacks, Security Services and Mechanisms  
+
+32. A Security Model, Asymmetric & Symmetric Key Ciphers  
+
+33. Substitution Techniques  
+
+34. Transposition Techniques  
+
+35. Data Encryption Standard (DES)  
+
+36. RSA Algorithm  
+
+37. Secure Socket Layer – Flipped Learning  

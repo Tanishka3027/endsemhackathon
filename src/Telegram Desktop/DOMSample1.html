@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- ById Example -->
+    <h2 id="myHeading">DOM by ID<h2>
+    <button id="changeBtnByid">By ID Example</button>
+<hr>
+    <!-- ByClassname Example -->
+    <h2 class="classheading">DOM by Classname</h2>
+    <button id="changeBtnByClass">by Classname Example</button>
+<hr>
+    <!-- By Tagname Example -->
+    <h2>DOM by Tagname</h2>
+    <p>First Paragraph</p>
+    <p>Second Paragraph</p>
+    <p>Third Paragraph</p>
+    <p>Fourth Paragraph</p>
+    <button id="changeBtnByTag">By Tagname Example</button>
+    <hr>
+
+    <!-- By Query Selector -->
+    <h2>DOM by Query Selector</h2>
+     <!-- First <p> element will be selected by querySelector("p") -->
+    <p>This is the first paragraph.</p>
+    <p>This is another paragraph.</p>
+
+    <!-- Element with class 'special' will be selected by querySelector(".special") -->
+    <div class="special">This is a special item.</div>
+    <button id="changeBtnQString">By Query Selector Example</button>
+
+    <!-- By Query Selector All -->
+    <h2>DOM by Query Selector All</h2>
+     <!-- First <p> element will be selected by querySelector("p") -->
+    <p>This is the first paragraph.</p>
+    <p>This is another paragraph.</p>
+
+    <button id="changeBtnQStringAll">By Query Selector All Example</button>
+
+
+    <script>
+            document.getElementById("changeBtnByid").onclick = function() {
+            let heading = document.getElementById("myHeading");
+            heading.style.color = "blue";
+            };
+
+            //By Classname example
+            document.getElementById("changeBtnByClass").onclick = function() {
+            let heading = document.getElementsByClassName("classheading");
+            heading[0].style.color = "red";
+            };
+
+            //By Tag name
+            document.getElementById("changeBtnByTag").onclick = function() {
+            let paragraphs = document.getElementsByTagName("p");
+            paragraphs[0].style.color="red";
+            };
+            
+            //By Query Selector
+            document.getElementById("changeBtnQString").onclick = function() {
+            let firstParagraph = document.querySelector("p");
+            let specialItem = document.querySelector(".special");
+
+            firstParagraph.style.color = "blue";
+            specialItem.style.fontWeight = "bold";
+            };
+            //By Query Selector All
+            document.getElementById("changeBtnQStringAll").onclick = function() {
+            let allParagraphs = document.querySelectorAll("p");
+            allParagraphs.forEach(p => p.style.color = "green");
+            };
+        </script>
+</body>
+</html>

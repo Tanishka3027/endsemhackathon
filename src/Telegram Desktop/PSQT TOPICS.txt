@@ -1,0 +1,67 @@
+PSQT TOPICS
+
+CO - 1
+
+1. Introduction to Probability: Sample Space, Different Types of Events, Definition, Additive Rule  
+
+2. Conditional Probability, Multiplicative Rule, Independent Events and Bayes Rule  
+
+3. Random Variables, Types and Their Probability Functions  
+
+4. Expected Value and Variance of a Random Variable  
+
+5. Bernoulli, Binomial Distributions and Their Applications  
+
+6. Applications of Poisson Distribution  
+
+---
+
+CO - 2
+
+7. Continuous Probability Distributions: Uniform, Exponential  
+
+8. Normal Distribution  
+
+9. Joint Random Variables, Marginal and Conditional Probability Functions for Jointly Distributed Variables  
+
+10. Measures of Central Tendencies  
+
+11. Measures of Dispersion  
+
+12. Different Methods of Studying Correlation  
+
+13. Predict the Association Between Two Variables Using Linear and Nonlinear Regression  
+
+---
+
+CO - 3
+
+14. Sample and Population, Steps Involved in the Testing of Hypothesis, Standard Error  
+
+15. Meaning of Inferential Statistics, Estimation, Point Estimation, Interval Estimation  
+
+16. Test of Significance for Single Mean: t-test and z-test  
+
+17. Test of Significance for Difference of Two Means: t-test, z-test  
+
+18. Chi-square Test for Goodness of Fit and Independence of Attributes  
+
+19. Central Limit Theorem and Its Applications, ANOVA I-way and Two-way  
+
+---
+
+CO - 4
+
+20. Characteristics of Queueing Systems. Stochastic Processes Overview  
+
+21. Queue Discipline, Kendall Notation, and Performance Measures  
+
+22. Birth-death Processes, Poisson Process, and Exponential Distribution  
+
+23. Birth-death Queueing Systems  
+
+24. Non-birth and Death Markovian Queueing Systems, Queueing Networks  
+
+25. Discrete-time Markov Chains, Continuous Time Markov Chains  
+
+26. Dissect the Long Run Probabilities Using Stochastic Process. Summarization of Course  

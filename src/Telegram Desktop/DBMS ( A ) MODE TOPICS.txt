@@ -1,0 +1,119 @@
+DBMS ( A ) MODE TOPICS
+
+CO - 1
+
+1. Course Handout Explanation, Database Fundamentals: DBMS Characteristics & Advantages  
+
+2. Database Environment, Database Users  
+
+3. Database Architecture, Data Independence, Languages, Tools, and Interface in DBMS, DBMS Types  
+
+4. Data Modelling: ER Model, Notation Used in ER Diagram  
+
+5. Constraint Types, Relationships in ER Model  
+
+6. Considerations in Designing ER Diagram. Enhanced ER Data Model, EER Diagram  
+
+7. ER to Relational Model  
+
+8. Normalization Process and Normal Forms  
+
+9. First, Second, Third Normal Forms, BCNF  
+
+---
+
+CO - 2
+
+10. Introduction to SQL  
+
+11. Data Definition and Other Languages in SQL, Creating Tables Using PostgreSQL  
+
+12. Data Types, Constraints, DML Statements  
+
+13. SQL Statements Using Nested Subqueries (Part-1)  
+
+14. SQL Statements Using Nested Subqueries (Part-2)  
+
+15. Joining Relations, Views, Compound Statements, User Defined Functions  
+
+16. Complex Queries with Syntax (Part-1)  
+
+17. Complex Queries with Syntax (Part-2)  
+
+18. Cursors, Triggers (Part-1)  
+
+19. Cursors, Triggers (Part-2)  
+
+20. Data Security Using Access Control  
+
+21. PL/SQL Programs with Syntax with Examples (Part-1)  
+
+22. PL/SQL Programs with Syntax with Examples (Part-2)  
+
+---
+
+CO - 3
+
+23. Introduction to Transaction Management & Transaction Processing Issues  
+
+24. Transaction States  
+
+25. ACID Properties  
+
+26. Problems During Multiple Transaction Processing  
+
+27. Concurrency Control Techniques (Locking Protocols) (Part-1)  
+
+28. Concurrency Control Techniques (Locking Protocols) (Part-2)  
+
+29. Timestamp-Based Protocols, Deadlock Prevention Techniques  
+
+30. Recovery Techniques (Rollback, Redo) to Ensure Data Consistency  
+
+31. Hashing Indexing Techniques  
+
+32. B-Tree Indexing Techniques  
+
+33. Query Optimization Strategies for Improving Query Performance  
+
+34. Introduction to NoSQL Databases  
+
+---
+
+CO - 4
+
+35. Introduction to NoSQL Databases  
+
+36. NoSQL Databases Characteristics (Key-Value, Document, Graph)  
+
+37. Big Data Concepts  
+
+38. Distributed Storage (DFS)  
+
+39. Hadoop Frameworks (HDFS)  
+
+40. Security Considerations in DBMS  
+
+41. Access Control in DBMS - Role-Based Access Control  
+
+42. Database Security Techniques (Encryption, Decryption)  
+
+43. Intrusion Detection Using SQL Injections  
+
+44. Introduction to Principles of Distributed Database Systems  
+
+45. Distributed Database Systems Architectures, Advantages, and Challenges  
+
+46. Replication Techniques  
+
+47. Data Consistency and Availability  
+
+48. Data Fragmentation (Horizontal)  
+
+49. Data Fragmentation Techniques (Vertical)  
+
+50. Distributed Transactions  
+
+51. Distributed Query Processing Using PostgreSQL  
+
+52. Distributed Transaction Locking Mechanism  

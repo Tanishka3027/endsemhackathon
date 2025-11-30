@@ -1,0 +1,123 @@
+NPS ( A ) MODE TOPICS
+
+CO - 1
+
+1. Introduction to computer networks  
+
+2. Fundamentals of data communications  
+
+3. Network types: PAN, LAN, MAN, WAN, Internet  
+
+4. Network software: OSI & TCP/IP Reference Model  
+
+5. The theoretical basis for Data Communication: Guided and Unguided Transmission Media  
+
+6. Switching, Problems (3 problems in Class) and TCP/IP reference model  
+
+7. DLL design issues & Framing Methods  
+
+8. Error Detection: Parity, 2D Parity, CRC, Checksum  
+
+9. Error Correction: Hamming Code  
+
+10. Elementary datalink layer protocols, Sliding Window Protocols  
+
+11. Pure ALOHA, Slotted ALOHA  
+
+12. CSMA Protocol, Persistent Methods  
+
+13. CSMA/CD, CSMA/CA  
+
+---
+
+CO - 2
+
+14. Design issues of Network layer  
+
+15. IP addressing, Classful Addressing  
+
+16. IP Problems1, IP Problems2  
+
+17. Classless Addressing, Examples  
+
+18. Subnetting, Subnetting Problems  
+
+19. Introduction to VLANs, VLANs  
+
+20. IP Protocols: IPV4 and IPV6 Header formats (repeated)  
+
+21. IP Tunneling, NAT and PAT  
+
+---
+
+CO - 3
+
+22. ARP, DHCP  
+
+23. Routing Algorithms: Optimality Principle, Flooding, Shortest Path Algorithm  
+
+24. Distance Vector, Link state, Hierarchical Routing  
+
+25. RIP, Autonomous Systems, OSPF and BGP  
+
+26. Introduction to Transport Layer, Process-to-Process Delivery  
+
+27. TCP Protocol (Header Format), UDP Protocol (Header Format)  
+
+28. TCP Connection Establishment, TCP Connection Release  
+
+29. Stream Control Transmission Protocol, SCTP Header  
+
+30. Congestion Control: Open loop, Congestion Control: Closed loop  
+
+31. Quality of Service, Leaky bucket and Token bucket  
+
+32. Introduction to Application Layer, DNS  
+
+33. Email Services, SMTP and POP Protocols  
+
+---
+
+CO - 4
+
+34. Introduction to Security, Security Requirements, Security Attacks  
+
+35. Symmetric and Asymmetric Cryptography Model, List of Symmetric and Asymmetric Cryptography Models  
+
+36. Caeser Cipher and Monoalphabetic Cipher, Playfair Cipher  
+
+37. Columnar Cipher, Railfence Cipher  
+
+38. DES Key generation, DES Encryption  
+
+39. S-DES, S-DES Problem  
+
+40. RSA, RSA Problem  
+
+41. Secure Socket Layer  
+
+42. Introduction to Ethernet, Ethernet Versions  
+
+---
+
+CO - 5
+
+43. Introduction to HDLC, Working of HDLC  
+
+44. CHAP, PAP  
+
+45. PPP, PPPoE  
+
+46. Understand the working of AAA  
+
+47. Introduction to IPSec, Understand the working of IPSec  
+
+48. ACL, OSPF V3  
+
+49. IPV6: EUI-64, DAD  
+
+50. Introduction to MPLS, Understand the working of MPLS  
+
+51. Introduction to Firewalls, Understand the working of Firewalls  
+
+52. Introduction to Hashing, Analyze Hashing techniques
